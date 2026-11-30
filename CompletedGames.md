@@ -63,3 +63,4 @@
 * Mad Father (Jacob)
 * Walkable Cities (Tom)
 * Dr. Langeskov, The Tiger, and The Terribly Cursed Emerald: A Whirlwind Heist (Jay)
+* Princess Remedy in a World of Hurt (Sly)
