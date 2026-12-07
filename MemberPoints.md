@@ -6,7 +6,7 @@
 * Jay: 0
 * Nick: infinity
 * Ian: 0
-* Avery: 2
+* Avery: 3
 * Emery: 3
 * Swoggles: infinity
 * CJ: 3
