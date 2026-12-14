@@ -1,6 +1,6 @@
 * Thomas: 2
 * Jacob: 5
-* Aidan: 1
+* Aidan: 2
 * Ryan: 0
 * Clark: 8
 * Jay: 0
