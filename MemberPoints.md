@@ -1,4 +1,4 @@
-* Thomas: 1
+* Thomas: 2
 * Jacob: 5
 * Aidan: 1
 * Ryan: 0
