@@ -1,5 +1,5 @@
 * Thomas: 1
-* Jacob: 4
+* Jacob: 5
 * Aidan: 1
 * Ryan: 0
 * Clark: 8
@@ -10,9 +10,9 @@
 * Emery: 3
 * Swoggles: infinity
 * CJ: 3
-* Jimmy: 2
+* Jimmy: 3
 * Dylan: 0
-* Tim: 4
+* Tim: 0
 * Morgan: 0
 * Sly: 0
 * Calvin: infinity
